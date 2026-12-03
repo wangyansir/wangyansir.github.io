@@ -8,6 +8,8 @@
     "README.md": "9f4cbc7a55fceda18b27ed24f8a0047133d6a9fe29d8678ac133d1d7f1c42ce4",
     "assets/aiot-system-architecture.svg": "0652324b8cffb5c92e04f96624fac3c774508e9582abb914ec4559ff75d19df8",
     "assets/dual-vector-concept.jpg": "363b7995ee679bd4dabe61fa5b4283b1030434745b2d5a7b1896a5f4debfe889",
+    "assets/dual-vector-framework-en.svg": "67941434a1f1c5236bc1608040ad45180726e29f4087af6f7de778732f17b27e",
+    "assets/dual-vector-framework-zh.svg": "b64e351137dad2277b45b7ef19a37670ceb7df31ff04f4ed1e07cf54d074d57f",
     "assets/favicon.svg": "a32cb48075661cb671b96c49e0cc7a9a437e5f9ae571b887c9dfeb8463a25256",
     "assets/fertigation-research-graphic.png": "5228673ad811a58fd33bb2675191620d9d7673ff41912ebaca91d29db1399305",
     "assets/fertigation-workflow.svg": "4f1a85509ae3f2f19eda6123763dacdfb2d961477868d53caf2e95af7975e9fb",
@@ -103,7 +105,7 @@
     "assets/zhang-haoyan-cv.pdf": "795e0ccc875ae3dad336b3c2e7e024c33958f5156479fe88226927a033059998",
     "en.html": "9868a6f6e2053cc7ae8383f66e088161f10edcf87147b7f7b9c90ecdb571e290",
     "files/rd-pldic.bib": "9cfcca4153c3b201b135144c34fb3bf977e553f6653cd9b72ea57e51d9a0bb4c",
-    "index.html": "66ebb178eaa438c403173b07af0471783c2940acb3404c81ff5765a611e8e789",
+    "index.html": "cb6fae5387787a13cf1317a4bcced7f01ee55d82e687b8e1f5ceb32cc2f2a213",
     "main.js": "f6b091ab56e6afb05bc5ee68fbe756f0a269ae70322fe770b32151675478c80b",
     "projects/aiot-fertigation-zh.html": "7937b8fae01a89716701ead1e28e8a31d51b2f1322ac707c63e265d53c22765f",
     "projects/aiot-fertigation.html": "5cc21b92073b397aa9babfd132f6ed748b5210818aa4849912bfa7c97c288aa3",
@@ -113,11 +115,11 @@
     "projects/uwb-key.html": "f6153e3db5dbe1aafb555f879cbad49722abdf1a10722b12f98410c9257351ef",
     "publications/rd-pldic-zh.html": "8bd1bd4e89b75e72ee10bf32b0c3553f845e3e37fa13ac258d84dd29017c8f86",
     "publications/rd-pldic.html": "69689057d5ab75e3f753420dc3aac15fd79746de94a0b30de7387aa72d0dd48c",
-    "research/dual-vector-control-zh.html": "ef3e6becefccd8426e9dd15df9dfeff63ba1b0083ad6a5510d432fa20becbb5b",
-    "research/dual-vector-control.html": "a9bcc2c1b6c8e12a74f16386dba41d799e97927c8203384c822686c5b8811e5a",
+    "research/dual-vector-control-zh.html": "aafb27eb0db625358992b0f02b8184ef1f9063c113bb1dafa4e7050357070c8f",
+    "research/dual-vector-control.html": "9e9a5131b6aeaaeadfb012204a684113e2a8effa572bc2fc7b19de8a14b65fef",
     "research/rail-inspection-zh.html": "20374ad51aafbf703b5dd08242f3ceb8e497faa9150ecc7b00235355f0359196",
     "research/rail-inspection.html": "3e166bcf8e3bcd7ec069303694e52b1203edac43009884dfd3cc9ce31b4df7bf",
     "style.css": "da211e833013e389e0d4d930482a4e6e1f999a9451c79f3abfa6aed7e0529e3f",
-    "zh.html": "e60900bb09643e41b9c0c27022645d80867269f3261298eb14cb11555eb2999d"
+    "zh.html": "edd7f1a0482f224748025a4a3091063bdbcc9d13e277fa30eb545ef967ebbde8"
   }
 }

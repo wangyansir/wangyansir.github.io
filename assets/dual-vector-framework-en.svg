@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Execution-constrained dual-vector control research framework</title>
+  <desc id="desc">A clean technical diagram showing the research path from a dual-vector predictive current-control baseline through bridge-leg timing constraints and executable vector schedules to a joint evaluation of current tracking and switching activity.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7.4" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9" fill="none" stroke="#55738c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7fafc"/><stop offset="1" stop-color="#edf3f6"/></linearGradient>
+  </defs>
+  <rect width="1200" height="680" rx="18" fill="#fbfcfd"/>
+  <path d="M34 112H1166" stroke="#dbe3e9"/>
+  <text x="54" y="51" fill="#5c7689" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2.4">PMSM DRIVE CONTROL · RESEARCH FRAMEWORK</text>
+  <text x="54" y="86" fill="#172c3b" font-family="Georgia,serif" font-size="27" font-weight="700">Executable dual-vector scheduling under leg-timing constraints</text>
+  <text x="1146" y="57" text-anchor="end" fill="#7b909f" font-family="Arial,sans-serif" font-size="13" letter-spacing="1.5">CONTROL DESIGN</text>
+
+  <g font-family="Arial,sans-serif">
+    <text x="68" y="158" fill="#708594" font-size="12" font-weight="700" letter-spacing="1.5">CONTROL INPUTS</text>
+    <rect x="60" y="178" width="180" height="104" rx="12" fill="#fff" stroke="#bac9d3" stroke-width="1.5"/>
+    <text x="150" y="216" text-anchor="middle" fill="#243e50" font-size="16" font-weight="700">Current reference</text>
+    <path d="M92 243H208" stroke="#ccd7de" stroke-width="1.5"/>
+    <text x="150" y="265" text-anchor="middle" fill="#708594" font-size="13">Measured drive state</text>
+
+    <path d="M240 230H282" stroke="#55738c" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="290" y="178" width="205" height="104" rx="12" fill="url(#wash)" stroke="#8da8ba" stroke-width="1.7"/>
+    <text x="392" y="216" text-anchor="middle" fill="#203b4e" font-size="16" font-weight="700">Dual-vector</text>
+    <text x="392" y="240" text-anchor="middle" fill="#203b4e" font-size="16" font-weight="700">current prediction</text>
+    <text x="392" y="264" text-anchor="middle" fill="#718797" font-size="12">ordered vectors · dwell time</text>
+
+    <path d="M495 230H538" stroke="#55738c" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="546" y="178" width="210" height="104" rx="12" fill="#fff" stroke="#bac9d3" stroke-width="1.5"/>
+    <text x="651" y="216" text-anchor="middle" fill="#243e50" font-size="16" font-weight="700">Feasibility screening</text>
+    <text x="651" y="244" text-anchor="middle" fill="#718797" font-size="13">executable sequences</text>
+    <text x="651" y="265" text-anchor="middle" fill="#718797" font-size="13">and timing choices</text>
+
+    <path d="M756 230H799" stroke="#55738c" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="807" y="178" width="180" height="104" rx="12" fill="#eef4f7" stroke="#8da8ba" stroke-width="1.7"/>
+    <text x="897" y="216" text-anchor="middle" fill="#203b4e" font-size="16" font-weight="700">Control choice</text>
+    <text x="897" y="244" text-anchor="middle" fill="#718797" font-size="13">under execution</text>
+    <text x="897" y="265" text-anchor="middle" fill="#718797" font-size="13">constraints</text>
+
+    <path d="M987 230H1030" stroke="#55738c" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="1038" y="178" width="108" height="104" rx="12" fill="#243e50"/>
+    <text x="1092" y="222" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Inverter</text>
+    <text x="1092" y="247" text-anchor="middle" fill="#d8e4eb" font-size="14">+ PMSM</text>
+
+    <rect x="390" y="369" width="522" height="84" rx="12" fill="#f4f7f9" stroke="#c5d1d9" stroke-width="1.4"/>
+    <text x="651" y="401" text-anchor="middle" fill="#29475b" font-size="16" font-weight="700">Bridge-leg switching-interval constraint</text>
+    <text x="651" y="428" text-anchor="middle" fill="#718797" font-size="13">minimum spacing between consecutive leg actions</text>
+    <path d="M651 369V310" stroke="#7894a7" stroke-width="1.8" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+
+    <rect x="252" y="489" width="736" height="114" rx="14" fill="#fff" stroke="#d7e0e6" stroke-width="1.4"/>
+    <text x="620" y="519" text-anchor="middle" fill="#617a8b" font-size="12" font-weight="700" letter-spacing="1.7">COMPARATIVE EVALUATION</text>
+    <rect x="286" y="539" width="285" height="42" rx="21" fill="#eaf1f5"/>
+    <text x="428" y="566" text-anchor="middle" fill="#29475b" font-size="15" font-weight="700">Current-tracking quality</text>
+    <path d="M606 560H633" stroke="#9aabb6" stroke-width="1.4"/>
+    <circle cx="649" cy="560" r="3" fill="#55738c"/>
+    <path d="M665 560H692" stroke="#9aabb6" stroke-width="1.4"/>
+    <rect x="708" y="539" width="245" height="42" rx="21" fill="#edf4f1"/>
+    <text x="830" y="566" text-anchor="middle" fill="#345c52" font-size="15" font-weight="700">Switching activity</text>
+    <text x="620" y="628" text-anchor="middle" fill="#8798a3" font-size="12">Evaluated together under matched drive conditions</text>
+  </g>
+</svg>
