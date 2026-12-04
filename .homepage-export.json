@@ -8,8 +8,8 @@
     "README.md": "9f4cbc7a55fceda18b27ed24f8a0047133d6a9fe29d8678ac133d1d7f1c42ce4",
     "assets/aiot-system-architecture.svg": "0652324b8cffb5c92e04f96624fac3c774508e9582abb914ec4559ff75d19df8",
     "assets/dual-vector-concept.jpg": "363b7995ee679bd4dabe61fa5b4283b1030434745b2d5a7b1896a5f4debfe889",
-    "assets/dual-vector-framework-en.svg": "67941434a1f1c5236bc1608040ad45180726e29f4087af6f7de778732f17b27e",
-    "assets/dual-vector-framework-zh.svg": "b64e351137dad2277b45b7ef19a37670ceb7df31ff04f4ed1e07cf54d074d57f",
+    "assets/dual-vector-framework-en.svg": "d57e047f08f516aa01d5a0bc02e26af95a07c64585662e47f0913a7a82291b17",
+    "assets/dual-vector-framework-zh.svg": "49cb567bf2cd6f81f17f41e86b9e319348979be701ec7ab6af34105a832fe49d",
     "assets/favicon.svg": "a32cb48075661cb671b96c49e0cc7a9a437e5f9ae571b887c9dfeb8463a25256",
     "assets/fertigation-research-graphic.png": "5228673ad811a58fd33bb2675191620d9d7673ff41912ebaca91d29db1399305",
     "assets/fertigation-workflow.svg": "4f1a85509ae3f2f19eda6123763dacdfb2d961477868d53caf2e95af7975e9fb",
@@ -73,7 +73,7 @@
     "assets/fonts/KaTeX_Typewriter-Regular.ttf": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa",
     "assets/fonts/KaTeX_Typewriter-Regular.woff": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7",
     "assets/fonts/KaTeX_Typewriter-Regular.woff2": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
-    "assets/haoyan-zhang-cv.pdf": "3919eacf87f305fd039f7c6b2b6b37c41a812bbefc2ad3056463fec557f3061a",
+    "assets/haoyan-zhang-cv.pdf": "cc8adc4051ff27e0db31b0c63e2fc7c43d47d15a50c842913ebfc64f49363006",
     "assets/highlight-LICENSE.txt": "6c081431591d9df696c82dc598fe1423765b8a299b200ed00b281afd0f64c490",
     "assets/homepage-preview.jpg": "4feb049fab3cafee00098c496ebf5bf5a188d1d809801b83cb7906c99e4d4249",
     "assets/icons/LICENSE.txt": "9b914eae88817d63b576eab5aafde7068c7a1abae125d7cdfb034f1da43a9afc",
@@ -105,7 +105,7 @@
     "assets/zhang-haoyan-cv.pdf": "795e0ccc875ae3dad336b3c2e7e024c33958f5156479fe88226927a033059998",
     "en.html": "9868a6f6e2053cc7ae8383f66e088161f10edcf87147b7f7b9c90ecdb571e290",
     "files/rd-pldic.bib": "9cfcca4153c3b201b135144c34fb3bf977e553f6653cd9b72ea57e51d9a0bb4c",
-    "index.html": "75ef6eb023cf962562fadbb3b1dd6192556dc1b161065d1619c1a51d95e3af33",
+    "index.html": "abe0f7ca9660e6d1cce12a4c50f004b21689cb13c748c3f902ef0b26255873ec",
     "main.js": "f6b091ab56e6afb05bc5ee68fbe756f0a269ae70322fe770b32151675478c80b",
     "projects/aiot-fertigation-zh.html": "7937b8fae01a89716701ead1e28e8a31d51b2f1322ac707c63e265d53c22765f",
     "projects/aiot-fertigation.html": "5cc21b92073b397aa9babfd132f6ed748b5210818aa4849912bfa7c97c288aa3",
@@ -115,11 +115,11 @@
     "projects/uwb-key.html": "f6153e3db5dbe1aafb555f879cbad49722abdf1a10722b12f98410c9257351ef",
     "publications/rd-pldic-zh.html": "8bd1bd4e89b75e72ee10bf32b0c3553f845e3e37fa13ac258d84dd29017c8f86",
     "publications/rd-pldic.html": "69689057d5ab75e3f753420dc3aac15fd79746de94a0b30de7387aa72d0dd48c",
-    "research/dual-vector-control-zh.html": "aafb27eb0db625358992b0f02b8184ef1f9063c113bb1dafa4e7050357070c8f",
-    "research/dual-vector-control.html": "9e9a5131b6aeaaeadfb012204a684113e2a8effa572bc2fc7b19de8a14b65fef",
+    "research/dual-vector-control-zh.html": "4679b81225543f47b61a966db46f3cbe571256dab2e674f08f0fda06359b8af1",
+    "research/dual-vector-control.html": "011e067b7f451b9e02744d2bc2c16d146115b8675b2a609e18986eeecd3f499e",
     "research/rail-inspection-zh.html": "ed4af105fdd44067b768508b502965fadf886bb782467010998d4cdfe66936d8",
     "research/rail-inspection.html": "7384c86265be93f86bd57e3e01702ae4e08695631a7720fde8eb38c3b883cf0a",
     "style.css": "da211e833013e389e0d4d930482a4e6e1f999a9451c79f3abfa6aed7e0529e3f",
-    "zh.html": "1631d21d919050f5a454e7623ce07de979ae12e4dea6cc480463e9ace7b41009"
+    "zh.html": "71f741be524d35bc6c25c7a8407fee3efcb2dbf7fb279662724dfab0973fabc5"
   }
 }
